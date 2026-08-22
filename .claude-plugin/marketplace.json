@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "planned",
-      "source": "./plugins/planned",
+      "source": "./",
       "displayName": "Planned",
       "description": "Access your events and use the Planned tools available to your account without leaving your agent.",
       "category": "Productivity"
