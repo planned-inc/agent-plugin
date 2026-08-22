@@ -22,7 +22,7 @@
         "websiteURL": "https://planned.com/",
         "brandColor": "#0A1013",
         "composerIcon": "./assets/planned-icon.svg",
-        "logo": "./assets/planned-icon.svg",
+        "logo": "./assets/logo.png",
         "defaultPrompt": [
           "Recommend where my distributed team should meet.",
           "Start payment facilitation for this event contract."
