@@ -20,6 +20,8 @@
         "category": "Productivity",
         "capabilities": ["Interactive", "Read", "Write"],
         "websiteURL": "https://planned.com/",
+        "privacyPolicyURL": "https://planned.com/legal/privacy-policy",
+        "termsOfServiceURL": "https://planned.com/legal/terms-of-use",
         "brandColor": "#0A1013",
         "composerIcon": "./assets/planned-icon.svg",
         "logo": "./assets/logo.png",
