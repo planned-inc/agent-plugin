@@ -1,0 +1,30 @@
+{
+  "name": "planned",
+  "version": "1.0.0",
+  "description": "Bring Planned into your agent workflow.",
+  "author": {
+    "name": "Planned",
+    "email": "support@planned.com",
+    "url": "https://planned.com/"
+  },
+  "homepage": "https://planned.com/",
+  "keywords": ["events", "where-to-meet", "payment-facilitation", "meeting-planning"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Planned",
+    "shortDescription": "Work with Planned from your agent.",
+    "longDescription": "Access your events and use the Planned tools available to your account without leaving your agent.",
+    "developerName": "Planned",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://planned.com/",
+    "brandColor": "#0A1013",
+    "composerIcon": "./assets/planned-icon.svg",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Recommend where my distributed team should meet.",
+      "Start payment facilitation for this event contract."
+    ]
+  }
+}

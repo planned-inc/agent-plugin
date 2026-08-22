@@ -22,7 +22,14 @@ In Claude Code:
 /plugin install planned@planned
 ```
 
-Codex reads the [Agent Plugins](https://agent-plugins.org/) manifests at the repository root — `plugin.json` and `mcp.json`. Browse and install from a configured marketplace with `/plugins` inside Codex; see [Codex's plugin documentation](https://learn.chatgpt.com/docs/plugins) for adding this repository as a marketplace.
+In Codex:
+
+```
+codex plugin marketplace add planned-inc/agent-plugin
+codex plugin add planned@planned
+```
+
+Codex reads `.agents/plugins/marketplace.json`, `.codex-plugin/plugin.json`, and `.mcp.json` from this repository.
 
 The first run opens a browser to sign in with Planned. Nothing works until that completes.
 
