@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "planned",
+  "displayName": "Planned",
+  "version": "1.0.0",
+  "description": "Access your events and use the Planned tools available to your account without leaving your agent.",
+  "author": {
+    "name": "Planned",
+    "email": "support@planned.com",
+    "url": "https://planned.com/"
+  },
+  "homepage": "https://planned.com/",
+  "keywords": ["events", "where-to-meet", "payment-facilitation", "meeting-planning"]
+}

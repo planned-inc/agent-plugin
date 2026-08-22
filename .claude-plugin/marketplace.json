@@ -1,0 +1,19 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "planned",
+  "owner": {
+    "name": "Planned",
+    "email": "support@planned.com",
+    "url": "https://planned.com/"
+  },
+  "description": "Planned skills and tools for agent clients.",
+  "plugins": [
+    {
+      "name": "planned",
+      "source": "./plugins/planned",
+      "displayName": "Planned",
+      "description": "Access your events and use the Planned tools available to your account without leaving your agent.",
+      "category": "Productivity"
+    }
+  ]
+}
