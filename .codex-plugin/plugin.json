@@ -9,7 +9,6 @@
   },
   "homepage": "https://planned.com/",
   "keywords": ["events", "where-to-meet", "payment-facilitation", "meeting-planning"],
-  "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Planned",

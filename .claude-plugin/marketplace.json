@@ -6,7 +6,7 @@
     "email": "support@planned.com",
     "url": "https://planned.com/"
   },
-  "description": "Planned skills and tools for agent clients.",
+  "description": "Planned tools and server-owned workflows for agent clients.",
   "plugins": [
     {
       "name": "planned",
