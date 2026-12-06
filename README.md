@@ -66,4 +66,4 @@ Full details, including every tool the workflows call, are in the [documentation
 
 ## License
 
-[MIT](LICENSE)
+Proprietary. Planned licenses the plugin for use with a Planned account. See [LICENSE](LICENSE).

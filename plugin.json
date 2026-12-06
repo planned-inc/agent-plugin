@@ -10,7 +10,7 @@
   },
   "homepage": "https://planned.com/",
   "repository": "https://github.com/planned-inc/agent-plugin",
-  "license": "MIT",
+  "license": "LicenseRef-Planned-Proprietary",
   "keywords": ["events", "where-to-meet", "payment-facilitation", "meeting-planning"],
   "extensions": {
     "com.openai.codex": {
