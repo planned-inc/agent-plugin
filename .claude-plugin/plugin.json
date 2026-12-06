@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "planned",
   "displayName": "Planned",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Access your events and use the Planned tools available to your account without leaving your agent.",
   "author": {
     "name": "Planned",
@@ -10,5 +10,12 @@
     "url": "https://planned.com/"
   },
   "homepage": "https://planned.com/",
-  "keywords": ["events", "where-to-meet", "payment-facilitation", "meeting-planning"]
+  "repository": "https://github.com/planned-inc/agent-plugin",
+  "license": "MIT",
+  "keywords": ["events", "where-to-meet", "payment-facilitation", "meeting-planning"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://mcp-docs.planned.com/",
+  "supportUrl": "https://mcp-docs.planned.com/#maintainer-contact",
+  "privacyPolicyUrl": "https://planned.com/legal/privacy-policy",
+  "termsOfServiceUrl": "https://planned.com/legal/terms-of-use"
 }

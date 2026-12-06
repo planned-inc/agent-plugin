@@ -19,6 +19,12 @@ Everything the plugin can do runs through the Planned MCP server, acting as the 
 In Claude Code:
 
 ```
+/plugin install planned --marketplace planned-inc/agent-plugin
+```
+
+Claude Code before 2.1.275 needs the marketplace added first:
+
+```
 /plugin marketplace add planned-inc/agent-plugin
 /plugin install planned@planned
 ```
@@ -60,4 +66,4 @@ Full details, including every tool the workflows call, are in the [documentation
 
 ## License
 
-No license is declared for this plugin.
+[MIT](LICENSE)
