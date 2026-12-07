@@ -9,6 +9,8 @@
     "url": "https://planned.com/"
   },
   "homepage": "https://planned.com/",
+  "repository": "https://github.com/planned-inc/agent-plugin",
+  "license": "LicenseRef-Planned-Proprietary",
   "keywords": ["events", "where-to-meet", "payment-facilitation", "meeting-planning"],
   "extensions": {
     "com.openai.codex": {
